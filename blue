@@ -1,0 +1,112 @@
+export default function HavenIQLandingPage() {
+  return (
+    <div className="bg-[#0A1A2F] text-white font-inter">
+      {/* Hero Section */}
+      <section className="min-h-screen flex flex-col items-center justify-center px-6 text-center">
+        <h1 className="text-4xl md:text-6xl font-bold font-sora mb-4 text-white">
+          Underwrite Tenants Like a Bank.
+        </h1>
+        <p className="text-xl md:text-2xl text-[#BAFBE4] mb-6">
+          Rental Risk & Compliance Intelligence.
+        </p>
+        <p className="max-w-xl text-lg mb-8">
+          Tenant screening only tells you data. HavenIQ predicts risk, detects fraud,
+          and generates audit-safe approval records.
+        </p>
+        <div className="flex gap-4">
+          <button className="bg-[#4AE3B5] text-[#0A1A2F] px-6 py-3 rounded-2xl font-bold text-lg">
+            Join the Beta
+          </button>
+          <button className="border border-[#4AE3B5] px-6 py-3 rounded-2xl text-[#4AE3B5] text-lg">
+            Watch a 60-second demo
+          </button>
+        </div>
+        {/* Placeholder for dashboard mockup */}
+        <div className="mt-12 w-full max-w-4xl h-64 bg-[#1B2B40] rounded-xl flex items-center justify-center text-[#4AE3B5]">
+          [Dashboard Risk Score Mockup]
+        </div>
+      </section>
+
+      {/* Problem Section */}
+      <section className="py-20 px-6 text-center">
+        <h2 className="text-3xl md:text-4xl font-bold font-sora mb-12">
+          Screening tools don’t protect you from risk.
+        </h2>
+        <div className="grid md:grid-cols-4 gap-8 max-w-5xl mx-auto">
+          {[
+            "Fake paystubs & falsified income documents",
+            "Voucher math is confusing and error-prone",
+            "Compliance mistakes risk lawsuits",
+            "Decisions are emotional instead of defensible"
+          ].map((text, idx) => (
+            <div key={idx} className="bg-[#1B2B40] p-6 rounded-xl">
+              <p>{text}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* What HavenIQ Does */}
+      <section className="py-20 px-6 text-center bg-[#0F243A]">
+        <h2 className="text-3xl md:text-4xl font-bold font-sora mb-12">
+          What HavenIQ Does
+        </h2>
+        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          {[
+            {
+              title: "Risk Score",
+              description: "Predicts likelihood of on-time rent"
+            },
+            {
+              title: "Income & Fraud Verification",
+              description: "Bank-linked verification, not PDFs"
+            },
+            {
+              title: "Compliance Intelligence",
+              description: "HUD, voucher, AMI logic automated"
+            }
+          ].map((item, idx) => (
+            <div key={idx} className="bg-[#1B2B40] p-6 rounded-xl">
+              <h3 className="text-xl font-bold mb-2">{item.title}</h3>
+              <p>{item.description}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Risk Score Screenshot */}
+      <section className="py-20 px-6 text-center">
+        <div className="max-w-3xl mx-auto bg-[#1B2B40] p-10 rounded-xl">
+          <p className="text-2xl text-[#4AE3B5] mb-4">Risk Score: 82</p>
+          <p>Flags: Verified Income • Low Credit Risk</p>
+          <p className="mt-4 font-bold text-lg">Approve • Conditional • Deny — with defensible reasoning</p>
+        </div>
+      </section>
+
+      {/* Social Proof Section */}
+      <section className="py-20 px-6 text-center bg-[#0F243A]">
+        <h2 className="text-2xl md:text-3xl font-bold font-sora mb-6">
+          Now selecting 10 Boston landlords for pilot access
+        </h2>
+        <p className="mb-6">Trusted by independent landlords, realtors, and compliance teams</p>
+        <div className="flex justify-center gap-10 text-[#4AE3B5]">
+          [Landlord Logo] [Realtor Logo] [Compliance Team Logo]
+        </div>
+      </section>
+
+      {/* Beta Sign-Up Form */}
+      <section className="py-20 px-6 text-center">
+        <h2 className="text-3xl font-bold font-sora mb-8">Apply for early access</h2>
+        <form className="max-w-xl mx-auto space-y-6">
+          <input className="w-full p-3 rounded bg-[#1B2B40] placeholder-white" placeholder="Name" />
+          <input className="w-full p-3 rounded bg-[#1B2B40] placeholder-white" placeholder="Email" />
+          <input className="w-full p-3 rounded bg-[#1B2B40] placeholder-white" placeholder="Phone" />
+          <input className="w-full p-3 rounded bg-[#1B2B40] placeholder-white" placeholder="Number of units owned" />
+          <button className="w-full bg-[#4AE3B5] text-[#0A1A2F] py-3 rounded-2xl font-bold text-lg">
+            Request Beta Access
+          </button>
+        </form>
+      </section>
+    </div>
+  );
+}
